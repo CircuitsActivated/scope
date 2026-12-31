@@ -18,7 +18,7 @@ File to play: `scope_384k.flac` (3:38, stereo, 384 kHz)
 
 | Sound output | Scope |
 |---|---|
-| Left (tip of a 3.5 mmplug) | X input, usually channel 1 |
+| Left (tip of a 3.5mm plug) | X input, usually channel 1 |
 | Right (ring) | Y input, usually channel 2 |
 | Ground (sleeve) | ground of both inputs |
 
